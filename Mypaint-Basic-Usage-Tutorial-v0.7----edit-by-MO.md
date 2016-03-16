@@ -1,4 +1,4 @@
-[From the project website](http://mypaint.intilinux.com/?page_id=3) originally written solely by Martin Renold, then updated and revised by Griatch in autumn of 2009 to cover the 0.7 version.
+[From the project website]*updated MO*(https://github.com/mypaint/mypaint/wiki/Basic-Usage-Tutorial-v0.7) originally written solely by Martin Renold, then updated and revised by Griatch in autumn of 2009 to cover the 0.7 version.
 
 Comments/Discussion
 -------------------
